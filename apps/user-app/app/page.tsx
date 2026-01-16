@@ -1,4 +1,4 @@
-import { getServerSession } from "next-auth";
+`import { getServerSession } from "next-auth";
 import { redirect } from 'next/navigation'
 import { authOptions } from "./lib/auth";
 
@@ -9,4 +9,4 @@ export default async function Page() {
   } else {
     redirect('/api/auth/signin')
   }
-}
+}`
